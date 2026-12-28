@@ -1,0 +1,6 @@
+{
+  "name": "PAW & POSH",
+  "description": "Premium neighborhood pet shop and care boutique offering thoughtfully selected food, toys, bedding, accessories, and grooming care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

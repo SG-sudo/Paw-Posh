@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-ivory: #F8F4EC;
+  --color-soft-beige: #E9DFD0;
+  --color-forest-green: #234B3A;
+  --color-caramel-brown: #A87645;
+  --color-muted-gold: #C9A24B;
+  --color-dark-charcoal: #222222;
+
+  --color-primary: #234B3A;
+  --color-on-primary: #F8F4EC;
+  --color-primary-hover: #1B3A2C;
+  --color-on-primary-hover: #FFFFFF;
+
+  --color-secondary: #A87645;
+  --color-on-secondary: #181818;
+
+  --color-accent-gold: #C9A24B;
+  --color-on-accent-gold: #222222;
+
+  --color-surface: #F8F4EC;
+  --color-on-surface: #222222;
+  --color-surface-container: #E9DFD0;
+  --color-on-surface-container: #222222;
+  --color-surface-card: #FEFCF8;
+  --color-on-surface-card: #222222;
+  --color-on-surface-muted: #605E58;
+
+  --color-outline: #C9C6BF;
+  --color-outline-subtle: #E6E2DA;
+
+  --color-success: #264E3D;
+  --color-on-success: #FFFFFF;
+  --color-warning: #94721F;
+  --color-on-warning: #060606;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
