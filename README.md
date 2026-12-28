@@ -2,10 +2,6 @@
 
 Premium neighborhood pet shop, grooming studio, and in-house veterinary care boutique website built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
-> **Address:** 91/18, Bosepukur Road, Kasba, Kolkata-700042  
-> **WhatsApp / Phone:** +91 87777 32806  
-> **Email:** leoalbiceleste2@gmail.com
-
 ---
 
 ## Features
